@@ -1,1 +1,1 @@
-![mini guide](http://imgur.com/a/RuLE5)Welcome to the TwitchPlayGo wiki!
+![mini guide](http://i.imgur.com/CytXMw3.png)Welcome to the TwitchPlayGo wiki!
